@@ -9,7 +9,11 @@ class ImageAnalyzer:
 
     def analyze_image(self, paragraph: str, number_of_images: int, image_index: int, image_url: str) -> tuple[str, str] | None:
         image_classification = self.image_classifier.classify_image(paragraph, number_of_images, image_index, image_url)
-        if image_classification.informative:
+        if image_classification is not None and image_classification.informative:
             image_transcription = self.image_transcriber.transcribe_image(paragraph, number_of_images, image_index, image_url)
-            return image_classification.description.replace('**', '*'), image_transcription.replace('**', '*')
+            if image_transcription is not None:
+                return image_classification.description.replace('**', '*'), image_transcription.replace('**', '*')
+            else:
+                # Return None if transcription failed to avoid processing this image
+                return None
         return None

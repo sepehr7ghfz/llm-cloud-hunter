@@ -1,0 +1,43 @@
+2025-10-20 17:16:50,947 - INFO - 14568 - Processing PDF file: C:\Users\umroot\Documents\llm-cloud-hunter\ground_truth\markdowns\anatomy_of_attack_exposed_keys_to_crypto_mining.pdf
+2025-10-20 17:16:50,947 - INFO - 14568 - 	Preprocessing OSCTI
+2025-10-20 17:16:50,948 - INFO - 14568 - 		Downloading PDF
+2025-10-20 17:16:50,948 - INFO - 14568 - 			Processing PDF file: anatomy_of_attack_exposed_keys_to_crypto_mining.pdf
+2025-10-20 17:16:50,948 - INFO - 14568 - 			Opening PDF file: anatomy_of_attack_exposed_keys_to_crypto_mining.pdf
+2025-10-20 17:16:50,953 - INFO - 14568 - 			Processing page 1/2
+2025-10-20 17:16:50,979 - INFO - 14568 - 			Processing page 2/2
+2025-10-20 17:16:50,984 - INFO - 14568 - 			Successfully processed PDF with 2 pages
+2025-10-20 17:16:50,985 - INFO - 14568 - 		Parsing HTML
+2025-10-20 17:16:50,988 - INFO - 14568 - 			Cleaning HTML
+2025-10-20 17:16:50,989 - INFO - 14568 - 			Fixing HTML structure
+2025-10-20 17:16:50,991 - INFO - 14568 - 			Filtering HTML elements
+2025-10-20 17:16:50,993 - INFO - 14568 - 			Parsing HTML
+2025-10-20 17:16:51,000 - INFO - 14568 - 			Refining Markdown
+2025-10-20 17:16:51,000 - INFO - 14568 - 		Splitting Markdown to paragraphs
+2025-10-20 17:16:51,001 - INFO - 14568 - 		Splitting Markdown and paragraphs to attack cases
+2025-10-20 17:16:51,331 - INFO - 14568 - 		Enhancing paragraphs with parent headings
+2025-10-20 17:16:51,331 - INFO - 14568 - 		Analyzing images
+2025-10-20 17:16:51,333 - INFO - 14568 - 		Filtering paragraphs
+2025-10-20 17:16:51,339 - INFO - 3968 - 	Processing paragraphs
+2025-10-20 17:16:52,834 - INFO - 26272 - Retrying request to /chat/completions in 0.477022 seconds
+2025-10-20 17:16:56,285 - INFO - 10528 - Retrying request to /chat/completions in 0.453776 seconds
+2025-10-20 17:16:57,767 - INFO - 336 - Retrying request to /chat/completions in 1.652000 seconds
+2025-10-20 17:16:57,982 - INFO - 26272 - Retrying request to /chat/completions in 2.272000 seconds
+2025-10-20 17:16:59,464 - INFO - 10528 - Retrying request to /chat/completions in 0.411329 seconds
+2025-10-20 17:16:59,629 - INFO - 336 - Retrying request to /chat/completions in 1.214000 seconds
+2025-10-20 17:17:00,038 - INFO - 10528 - Retrying request to /chat/completions in 3.783000 seconds
+2025-10-20 17:17:00,374 - INFO - 26272 - Retrying request to /chat/completions in 0.889662 seconds
+2025-10-20 17:17:01,441 - ERROR - 26272 - Error extracting implicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 30000, Used 28519, Requested 2281. Please try again in 1.6s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:17:01,628 - INFO - 26272 - Retrying request to /chat/completions in 4.826000 seconds
+2025-10-20 17:17:02,599 - WARNING - 336 - Invalid TTP: attack.ta0007
+2025-10-20 17:17:04,034 - ERROR - 10528 - Error extracting implicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 30000, Used 28161, Requested 2450. Please try again in 1.222s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:17:04,232 - INFO - 10528 - Retrying request to /chat/completions in 4.492000 seconds
+2025-10-20 17:17:08,888 - INFO - 10528 - Retrying request to /chat/completions in 7.973000 seconds
+2025-10-20 17:17:10,220 - INFO - 26272 - Retrying request to /chat/completions in 0.440022 seconds
+2025-10-20 17:17:10,802 - INFO - 26272 - Retrying request to /chat/completions in 1.094000 seconds
+2025-10-20 17:17:12,573 - INFO - 26272 - Retrying request to /chat/completions in 0.427253 seconds
+2025-10-20 17:17:14,764 - WARNING - 26272 - Invalid TTP: attack.ta0005
+2025-10-20 17:17:17,094 - ERROR - 10528 - Error extracting TTPs: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 30000, Used 28522, Requested 4184. Please try again in 5.412s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:17:17,100 - INFO - 3968 - 	Processing rules
+2025-10-20 17:17:18,621 - INFO - 3968 - Retrying request to /chat/completions in 2.512000 seconds
+2025-10-20 17:17:21,244 - INFO - 3968 - Retrying request to /chat/completions in 0.757048 seconds
+2025-10-20 17:17:22,162 - ERROR - 3968 - Error extracting IOCs: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 30000, Used 29412, Requested 1575. Please try again in 1.974s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}

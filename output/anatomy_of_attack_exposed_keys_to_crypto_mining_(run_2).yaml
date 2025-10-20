@@ -1,0 +1,52 @@
+-   title: Anomalous S3 Bucket Enumeration via S3 Browser from Unusual Geography
+    status: experimental
+    description: Detection of ListBuckets operation performed using an unusual User-Agent (S3 Browser 9.5.5) and an uncommon geographic IP address (Indonesia - 182.1.229.252). This may indicate unauthorized access using exposed AWS keys, particularly if such behavior is anomalous for the environment.
+    references:
+        - C:\Users\umroot\Documents\llm-cloud-hunter\ground_truth\markdowns\anatomy_of_attack_exposed_keys_to_crypto_mining.pdf
+    author: LLMCloudHunter
+    date: 2025/10/20
+    tags:
+        - attack.t1580
+    logsource:
+        product: aws
+        service: cloudtrail
+    detection:
+        selection:
+            eventSource: s3.amazonaws.com
+            eventName: ListBuckets
+        selection_ioc_ip:
+            sourceIPAddress: 182.1.229.252
+        selection_ioc_ua:
+            userAgent|contains: S3 Browser 9.5.5
+        condition: selection and (selection_ioc_ip or selection_ioc_ua)
+    falsepositives:
+        - Rare legitimate use of S3 Browser from Indonesia by trusted personnel or automated systems
+    level: low
+-   title: EC2 Key Pair and Security Group Creation for Crypto Mining
+    status: experimental
+    description: Detects creation of EC2 KeyPairs and SecurityGroups potentially associated with unauthorized crypto mining activity. These actions were used to enable SSH access via TCP/22 from 0.0.0.0/0 and facilitate EC2 instance deployment.
+    references:
+        - C:\Users\umroot\Documents\llm-cloud-hunter\ground_truth\markdowns\anatomy_of_attack_exposed_keys_to_crypto_mining.pdf
+    author: LLMCloudHunter
+    date: 2025/10/20
+    tags:
+        - attack.t1578
+        - attack.t1578.005
+    logsource:
+        product: aws
+        service: cloudtrail
+    detection:
+        keypair_creation:
+            eventSource: ec2.amazonaws.com
+            eventName: CreateKeyPair
+        securitygroup_creation:
+            eventSource: ec2.amazonaws.com
+            eventName: CreateSecurityGroup
+        selection_ioc_ip:
+            sourceIPAddress: 182.1.229.252
+        selection_ioc_ua:
+            userAgent|contains: S3 Browser 9.5.5
+        condition: (keypair_creation or securitygroup_creation) and (selection_ioc_ip or selection_ioc_ua)
+    falsepositives:
+        - Automated infrastructure provisioning tools (e.g., Terraform, CloudFormation) during legitimate deployment
+    level: high

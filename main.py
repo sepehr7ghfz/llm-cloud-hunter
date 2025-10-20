@@ -7,9 +7,15 @@ from utils import setup_logging, dump_yaml
 from llm_cloud_hunter import LLMCloudHunter
 
 
-def _get_file_path(directory_path: str, url: str, case_number: int | None) -> str:
-    url = url if url.endswith('/') else url + '/'
-    base_name = url.split('/')[-2].lower().replace('-', '_')
+def _get_file_path(directory_path: str, source: str, case_number: int | None) -> str:
+    # Handle PDF files
+    if source.lower().endswith('.pdf'):
+        base_name = os.path.splitext(os.path.basename(source))[0].lower().replace('-', '_').replace(' ', '_')
+    else:
+        # Handle URLs
+        source = source if source.endswith('/') else source + '/'
+        base_name = source.split('/')[-2].lower().replace('-', '_')
+    
     case_name = base_name if case_number is None else f'{base_name}_(case_{case_number})'
     run_number = 1
     while True:
@@ -20,76 +26,75 @@ def _get_file_path(directory_path: str, url: str, case_number: int | None) -> st
         run_number += 1
 
 
-def _write_output(url: str, case_number: int | None, rules: dict | list[dict]) -> None:
+def _write_output(source: str, case_number: int | None, rules: dict | list[dict]) -> None:
     directory_path = os.path.abspath('output')
     if not os.path.exists(directory_path):
         os.makedirs(directory_path)
 
-    file_path = _get_file_path(directory_path, url, case_number)
+    file_path = _get_file_path(directory_path, source, case_number)
 
     with open(file_path, 'w') as f:
         f.write(dump_yaml(rules))
 
 
-def main(urls: str | list[str]) -> None:
+def main(sources: str | list[str]) -> None:
     setup_logging()
     load_dotenv()
 
-    if isinstance(urls, str):
-        urls = [urls]
+    if isinstance(sources, str):
+        sources = [sources]
 
     llm_cloud_hunter = LLMCloudHunter()
 
     with ThreadPoolExecutor() as executor:
-        future_to_url = {executor.submit(llm_cloud_hunter.process_url, url): url for url in urls}
-        for future in as_completed(future_to_url):
-            url = future_to_url[future]
+        future_to_source = {executor.submit(llm_cloud_hunter.process_source, source): source for source in sources}
+        for future in as_completed(future_to_source):
+            source = future_to_source[future]
             attack_cases = future.result()
             for rules, case_number in attack_cases:
-                _write_output(url, case_number, rules)
+                if rules is not None:
+                    _write_output(source, case_number, rules)
+                else:
+                    source_type = "PDF" if source.lower().endswith('.pdf') else "URL"
+                    print(f"Warning: No rules generated for {source_type} {source} case {case_number}")
 
 
 if __name__ == '__main__':
-    urls = []
-    #####   Done and have ground truth    #####
+    sources = []
+    
+    #####   PDF FILES - Processing Report    #####
+    # Processing the specific  report requested
+    sources.append(r'C:\Users\umroot\Documents\llm-cloud-hunter\Modern-Asian-APT-groups-TTPs_report_eng.pdf')
+    
+    #####   URLs - Done and have ground truth    #####
+    # Done by Yuval - commented out for now
+    # sources.append('https://permiso.io/blog/s/anatomy-of-attack-exposed-keys-to-crypto-mining/')
+    # sources.append('https://expel.com/blog/behind-the-scenes-expel-soc-alert-aws/')
+    # sources.append('https://unit42.paloaltonetworks.com/shinyhunters-ransomware-extortion/')
+    # sources.append('https://unit42.paloaltonetworks.com/malicious-operations-of-exposed-iam-keys-cryptojacking/')
+    # sources.append('https://unit42.paloaltonetworks.com/compromised-cloud-compute-credentials/')
+    # sources.append('https://www.lacework.com/blog/detecting-ai-resource-hijacking-with-composite-alerts/')
+    # sources.append('https://expel.com/blog/finding-evil-in-aws/')
 
-    # Done by Yuval
-    # urls.append('https://permiso.io/blog/s/anatomy-of-attack-exposed-keys-to-crypto-mining/')
-    # urls.append('https://expel.com/blog/behind-the-scenes-expel-soc-alert-aws/')
-    # urls.append('https://unit42.paloaltonetworks.com/shinyhunters-ransomware-extortion/')
-    # urls.append('https://unit42.paloaltonetworks.com/malicious-operations-of-exposed-iam-keys-cryptojacking/')
-    # urls.append('https://unit42.paloaltonetworks.com/compromised-cloud-compute-credentials/')
-    # urls.append('https://www.lacework.com/blog/detecting-ai-resource-hijacking-with-composite-alerts/')
-    # urls.append('https://expel.com/blog/finding-evil-in-aws/')
+    # sources.append('https://expel.com/blog/incident-report-from-cli-to-console-chasing-an-attacker-in-aws/')
+    # sources.append('https://expel.com/blog/incident-report-stolen-aws-access-keys/')
+    # sources.append('https://permiso.io/blog/lucr-3-scattered-spider-getting-saas-y-in-the-cloud/')
+    # sources.append('https://www.invictus-ir.com/news/ransomware-in-the-cloud/')
+    # sources.append('https://sysdig.com/blog/cloud-breach-terraform-data-theft/')
+    # sources.append('https://securitylabs.datadoghq.com/articles/tales-from-the-cloud-trenches-ecs-crypto-mining/')
+    # sources.append('https://securitylabs.datadoghq.com/articles/tales-from-the-cloud-trenches-raiding-for-vaults-buckets-secrets/')
+    # sources.append('https://securitylabs.datadoghq.com/articles/tales-from-the-cloud-trenches-aws-activity-to-phishing/')
+    # sources.append('https://www.invictus-ir.com/news/the-curious-case-of-dangerdev-protonmail-me/')
+    # sources.append('https://aws.amazon.com/blogs/security/two-real-life-examples-of-why-limiting-permissions-works-lessons-from-aws-cirt/')
+    # sources.append('https://permiso.io/blog/s/unmasking-guivil-new-cloud-threat-actor/')
+    # sources.append('https://unit42.paloaltonetworks.com/sugarcrm-cloud-incident-black-hat/')
 
-    # urls.append('https://expel.com/blog/incident-report-from-cli-to-console-chasing-an-attacker-in-aws/')
-    # urls.append('https://expel.com/blog/incident-report-stolen-aws-access-keys/')
-    # urls.append('https://permiso.io/blog/lucr-3-scattered-spider-getting-saas-y-in-the-cloud/')
-    # urls.append('https://www.invictus-ir.com/news/ransomware-in-the-cloud/')
-    # urls.append('https://sysdig.com/blog/cloud-breach-terraform-data-theft/')
-    # urls.append('https://securitylabs.datadoghq.com/articles/tales-from-the-cloud-trenches-ecs-crypto-mining/')
-    # urls.append('https://securitylabs.datadoghq.com/articles/tales-from-the-cloud-trenches-raiding-for-vaults-buckets-secrets/')
-    # urls.append('https://securitylabs.datadoghq.com/articles/tales-from-the-cloud-trenches-aws-activity-to-phishing/')
-    # urls.append('https://www.invictus-ir.com/news/the-curious-case-of-dangerdev-protonmail-me/')
-    # urls.append('https://aws.amazon.com/blogs/security/two-real-life-examples-of-why-limiting-permissions-works-lessons-from-aws-cirt/')
-    # urls.append('https://permiso.io/blog/s/unmasking-guivil-new-cloud-threat-actor/')
-    urls.append('https://unit42.paloaltonetworks.com/sugarcrm-cloud-incident-black-hat/')
-
-
-
-    #Done by Lavi
-
-    #####   Done but need ground truth  #####
-
-
-    # Need to run
-
-    # not working...
-    #   error: in _process_paragraph KeyError: 's'
-
+    #####   Additional PDF FILES - New capability    #####
+    # sources.append('APT29 reports/Mandiant_2018-11-19.pdf')
+    # sources.append('APT41 Reports/Fireeye_2019-08-07.pdf')
 
     start_time = time.time()
-    main(urls)
+    main(sources)
     end_time = time.time()
     minutes = int((end_time - start_time) / 60)
     seconds = round((end_time - start_time) - (minutes * 60))

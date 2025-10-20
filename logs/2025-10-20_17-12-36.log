@@ -1,0 +1,33 @@
+2025-10-20 17:12:39,462 - INFO - 21476 - Processing PDF file: C:\Users\umroot\Documents\llm-cloud-hunter\ground_truth\markdowns\anatomy_of_attack_exposed_keys_to_crypto_mining.pdf
+2025-10-20 17:12:39,463 - INFO - 21476 - 	Preprocessing OSCTI
+2025-10-20 17:12:39,463 - INFO - 21476 - 		Downloading PDF
+2025-10-20 17:12:39,463 - INFO - 21476 - 			Processing PDF file: anatomy_of_attack_exposed_keys_to_crypto_mining.pdf
+2025-10-20 17:12:39,464 - INFO - 21476 - 			Opening PDF file: anatomy_of_attack_exposed_keys_to_crypto_mining.pdf
+2025-10-20 17:12:39,468 - INFO - 21476 - 			Processing page 1/2
+2025-10-20 17:12:39,481 - INFO - 21476 - 			Processing page 2/2
+2025-10-20 17:12:39,483 - INFO - 21476 - 			Successfully processed PDF with 2 pages
+2025-10-20 17:12:39,483 - INFO - 21476 - 		Parsing HTML
+2025-10-20 17:12:39,484 - INFO - 21476 - 			Cleaning HTML
+2025-10-20 17:12:39,485 - INFO - 21476 - 			Fixing HTML structure
+2025-10-20 17:12:39,485 - INFO - 21476 - 			Filtering HTML elements
+2025-10-20 17:12:39,486 - INFO - 21476 - 			Parsing HTML
+2025-10-20 17:12:39,490 - INFO - 21476 - 			Refining Markdown
+2025-10-20 17:12:39,490 - INFO - 21476 - 		Splitting Markdown to paragraphs
+2025-10-20 17:12:39,490 - INFO - 21476 - 		Splitting Markdown and paragraphs to attack cases
+2025-10-20 17:12:39,866 - INFO - 21476 - 		Enhancing paragraphs with parent headings
+2025-10-20 17:12:39,866 - INFO - 21476 - 		Analyzing images
+2025-10-20 17:12:39,868 - INFO - 21476 - 		Filtering paragraphs
+2025-10-20 17:12:39,871 - INFO - 5208 - 	Processing paragraphs
+2025-10-20 17:12:40,402 - INFO - 12240 - Retrying request to /chat/completions in 0.405058 seconds
+2025-10-20 17:12:40,430 - INFO - 15072 - Retrying request to /chat/completions in 0.498868 seconds
+2025-10-20 17:12:40,450 - INFO - 23104 - Retrying request to /chat/completions in 0.459744 seconds
+2025-10-20 17:12:40,454 - INFO - 21672 - Retrying request to /chat/completions in 0.399978 seconds
+2025-10-20 17:12:40,925 - INFO - 12240 - Retrying request to /chat/completions in 0.934050 seconds
+2025-10-20 17:12:40,935 - INFO - 21672 - Retrying request to /chat/completions in 0.828879 seconds
+2025-10-20 17:12:41,021 - INFO - 23104 - Retrying request to /chat/completions in 0.789479 seconds
+2025-10-20 17:12:41,035 - INFO - 15072 - Retrying request to /chat/completions in 0.936719 seconds
+2025-10-20 17:12:41,859 - ERROR - 21672 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-10-20 17:12:41,925 - ERROR - 23104 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-10-20 17:12:41,967 - ERROR - 12240 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-10-20 17:12:42,151 - ERROR - 15072 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-10-20 17:12:42,152 - WARNING - 5208 - No rules generated from paragraphs

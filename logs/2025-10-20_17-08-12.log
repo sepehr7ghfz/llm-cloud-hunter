@@ -1,0 +1,42 @@
+2025-10-20 17:08:15,655 - INFO - 14272 - Processing URL: C:\Users\umroot\Documents\llm-cloud-hunter\ground_truth\markdowns\anatomy_of_attack_exposed_keys_to_crypto_mining.txt
+2025-10-20 17:08:15,655 - INFO - 14272 - 	Preprocessing OSCTI
+2025-10-20 17:08:15,656 - INFO - 14272 - 		Downloading HTML
+2025-10-20 17:08:15,656 - INFO - 14272 - 			Initializing Chrome web driver
+2025-10-20 17:08:22,153 - INFO - 14272 - 			Fetching website
+2025-10-20 17:08:22,222 - INFO - 14272 - 			Scrolling down to the bottom of the page
+2025-10-20 17:08:23,250 - INFO - 14272 - 			Waiting for page to fully load
+2025-10-20 17:08:26,282 - INFO - 14272 - 			Extracting relevant element
+2025-10-20 17:08:28,489 - INFO - 14272 - 		Parsing HTML
+2025-10-20 17:08:28,491 - INFO - 14272 - 			Cleaning HTML
+2025-10-20 17:08:28,493 - INFO - 14272 - 			Fixing HTML structure
+2025-10-20 17:08:28,493 - INFO - 14272 - 			Filtering HTML elements
+2025-10-20 17:08:28,493 - INFO - 14272 - 			Parsing HTML
+2025-10-20 17:08:28,494 - INFO - 14272 - 			Refining Markdown
+2025-10-20 17:08:28,496 - INFO - 14272 - 		Splitting Markdown to paragraphs
+2025-10-20 17:08:28,497 - INFO - 14272 - 		Splitting Markdown and paragraphs to attack cases
+2025-10-20 17:08:28,851 - INFO - 14272 - 		Enhancing paragraphs with parent headings
+2025-10-20 17:08:28,852 - INFO - 14272 - 		Analyzing images
+2025-10-20 17:08:29,333 - INFO - 10744 - Retrying request to /chat/completions in 0.452044 seconds
+2025-10-20 17:08:29,906 - INFO - 10744 - Retrying request to /chat/completions in 0.824447 seconds
+2025-10-20 17:08:31,447 - ERROR - 10744 - Error classifying image (attempt 1/3): Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-10-20 17:08:31,890 - INFO - 10744 - Retrying request to /chat/completions in 0.397262 seconds
+2025-10-20 17:08:32,378 - INFO - 10744 - Retrying request to /chat/completions in 0.822833 seconds
+2025-10-20 17:08:33,579 - ERROR - 10744 - Error classifying image (attempt 2/3): Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-10-20 17:08:33,799 - INFO - 10744 - Retrying request to /chat/completions in 0.405975 seconds
+2025-10-20 17:08:34,301 - INFO - 10744 - Retrying request to /chat/completions in 0.781226 seconds
+2025-10-20 17:08:35,225 - ERROR - 10744 - Error classifying image (attempt 3/3): Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-10-20 17:08:35,228 - INFO - 14272 - 		Filtering paragraphs
+2025-10-20 17:08:35,235 - INFO - 27004 - 	Processing paragraphs
+2025-10-20 17:08:35,398 - INFO - 22024 - Retrying request to /chat/completions in 0.389038 seconds
+2025-10-20 17:08:35,401 - INFO - 19044 - Retrying request to /chat/completions in 0.482862 seconds
+2025-10-20 17:08:35,410 - INFO - 26020 - Retrying request to /chat/completions in 0.485646 seconds
+2025-10-20 17:08:35,443 - INFO - 26560 - Retrying request to /chat/completions in 0.490560 seconds
+2025-10-20 17:08:35,984 - INFO - 19044 - Retrying request to /chat/completions in 0.777859 seconds
+2025-10-20 17:08:36,045 - INFO - 26560 - Retrying request to /chat/completions in 0.965283 seconds
+2025-10-20 17:08:36,328 - INFO - 22024 - Retrying request to /chat/completions in 0.952162 seconds
+2025-10-20 17:08:36,350 - INFO - 26020 - Retrying request to /chat/completions in 0.948662 seconds
+2025-10-20 17:08:36,868 - ERROR - 19044 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-10-20 17:08:37,141 - ERROR - 26560 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-10-20 17:08:37,390 - ERROR - 26020 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-10-20 17:08:37,642 - ERROR - 22024 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-10-20 17:08:37,644 - WARNING - 27004 - No rules generated from paragraphs

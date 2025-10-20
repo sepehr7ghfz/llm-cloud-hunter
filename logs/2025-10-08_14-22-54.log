@@ -1,0 +1,25 @@
+2025-10-08 14:22:56,818 - INFO - 18108 - Processing https://sysdig.com/blog/cloud-breach-terraform-data-theft/
+2025-10-08 14:22:56,819 - INFO - 18108 - 	Preprocessing OSCTI
+2025-10-08 14:22:56,819 - INFO - 18108 - 		Downloading HTML
+2025-10-08 14:22:56,819 - INFO - 18108 - 			Initializing Chrome web driver
+2025-10-08 14:23:00,562 - INFO - 18108 - 			Fetching website
+2025-10-08 14:23:02,638 - INFO - 18108 - 			Scrolling down to the bottom of the page
+2025-10-08 14:23:03,667 - INFO - 18108 - 			Waiting for page to fully load
+2025-10-08 14:23:07,966 - INFO - 18108 - 			Extracting relevant element
+2025-10-08 14:23:10,335 - INFO - 18108 - 		Parsing HTML
+2025-10-08 14:23:10,370 - INFO - 18108 - 			Cleaning HTML
+2025-10-08 14:23:10,374 - INFO - 18108 - 			Fixing HTML structure
+2025-10-08 14:23:10,387 - INFO - 18108 - 			Filtering HTML elements
+2025-10-08 14:23:10,396 - INFO - 18108 - 			Parsing HTML
+2025-10-08 14:23:10,411 - INFO - 18108 - 			Refining Markdown
+2025-10-08 14:23:10,412 - INFO - 18108 - 		Splitting Markdown to paragraphs
+2025-10-08 14:23:10,412 - INFO - 18108 - 		Splitting Markdown and paragraphs to attack cases
+2025-10-08 14:23:10,736 - INFO - 18108 - 		Enhancing paragraphs with parent headings
+2025-10-08 14:23:10,736 - INFO - 18108 - 		Analyzing images
+2025-10-08 14:23:16,936 - INFO - 7488 - Retrying request to /chat/completions in 2.416000 seconds
+2025-10-08 14:23:17,372 - INFO - 11116 - Retrying request to /chat/completions in 2.942000 seconds
+2025-10-08 14:23:19,049 - ERROR - 1204 - Error transcribing image: Error code: 400 - {'error': {'message': 'Timeout while downloading https://cdn.prod.website-files.com/681e366f54a6e3ce87159ca4/6877c45d51848dde3bc4ac93_image-46-1170x167.png.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_image_url'}}
+2025-10-08 14:23:19,471 - INFO - 7488 - Retrying request to /chat/completions in 2.416000 seconds
+2025-10-08 14:23:20,428 - INFO - 11116 - Retrying request to /chat/completions in 2.942000 seconds
+2025-10-08 14:23:22,012 - ERROR - 7488 - Error transcribing image: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 30000, Used 30000, Requested 1208. Please try again in 2.416s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-08 14:23:23,469 - ERROR - 11116 - Error transcribing image: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 30000, Used 30000, Requested 1471. Please try again in 2.942s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}

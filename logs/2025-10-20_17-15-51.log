@@ -1,0 +1,29 @@
+2025-10-20 17:15:54,571 - INFO - 16716 - Processing PDF file: C:\Users\umroot\Documents\llm-cloud-hunter\ground_truth\markdowns\anatomy_of_attack_exposed_keys_to_crypto_mining.pdf
+2025-10-20 17:15:54,572 - INFO - 16716 - 	Preprocessing OSCTI
+2025-10-20 17:15:54,572 - INFO - 16716 - 		Downloading PDF
+2025-10-20 17:15:54,573 - INFO - 16716 - 			Processing PDF file: anatomy_of_attack_exposed_keys_to_crypto_mining.pdf
+2025-10-20 17:15:54,573 - INFO - 16716 - 			Opening PDF file: anatomy_of_attack_exposed_keys_to_crypto_mining.pdf
+2025-10-20 17:15:54,577 - INFO - 16716 - 			Processing page 1/2
+2025-10-20 17:15:54,594 - INFO - 16716 - 			Processing page 2/2
+2025-10-20 17:15:54,596 - INFO - 16716 - 			Successfully processed PDF with 2 pages
+2025-10-20 17:15:54,596 - INFO - 16716 - 		Parsing HTML
+2025-10-20 17:15:54,597 - INFO - 16716 - 			Cleaning HTML
+2025-10-20 17:15:54,598 - INFO - 16716 - 			Fixing HTML structure
+2025-10-20 17:15:54,599 - INFO - 16716 - 			Filtering HTML elements
+2025-10-20 17:15:54,599 - INFO - 16716 - 			Parsing HTML
+2025-10-20 17:15:54,603 - INFO - 16716 - 			Refining Markdown
+2025-10-20 17:15:54,603 - INFO - 16716 - 		Splitting Markdown to paragraphs
+2025-10-20 17:15:54,604 - INFO - 16716 - 		Splitting Markdown and paragraphs to attack cases
+2025-10-20 17:15:54,910 - INFO - 16716 - 		Enhancing paragraphs with parent headings
+2025-10-20 17:15:54,911 - INFO - 16716 - 		Analyzing images
+2025-10-20 17:15:54,912 - INFO - 16716 - 		Filtering paragraphs
+2025-10-20 17:15:54,920 - INFO - 26876 - 	Processing paragraphs
+2025-10-20 17:16:02,102 - INFO - 13208 - Retrying request to /chat/completions in 0.447777 seconds
+2025-10-20 17:16:02,662 - INFO - 26720 - Retrying request to /chat/completions in 0.389465 seconds
+2025-10-20 17:16:03,188 - WARNING - 9556 - Invalid TTP: attack.ta0007
+2025-10-20 17:16:03,657 - INFO - 13208 - Retrying request to /chat/completions in 3.908000 seconds
+2025-10-20 17:16:05,593 - WARNING - 26720 - Invalid TTP: attack.ta0004
+2025-10-20 17:16:05,594 - WARNING - 26720 - Invalid TTP: attack.ta0003
+2025-10-20 17:16:10,314 - INFO - 13208 - Retrying request to /chat/completions in 4.562000 seconds
+2025-10-20 17:16:15,022 - INFO - 13208 - Retrying request to /chat/completions in 1.084000 seconds
+2025-10-20 17:16:16,206 - ERROR - 13208 - Error extracting implicit API calls: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}

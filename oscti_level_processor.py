@@ -64,7 +64,15 @@ class OSCTILevelProcessor:
         return indexes_to_events
 
     def process_rules(self, rules: dict | list[dict], markdown: str) -> dict | list[dict]:
+        if rules is None:
+            logging.warning("No rules provided to process")
+            return None
+            
         rules = self.rule_optimizer.optimize_rules(rules)
+        
+        if rules is None:
+            logging.warning("Rule optimization returned None")
+            return None
 
         index_to_rule = {index: rule for index, rule in enumerate(rules)}
         indexes_to_events = OSCTILevelProcessor._generate_indexes_to_events(index_to_rule)
@@ -90,7 +98,7 @@ class OSCTILevelProcessor:
             rules = list(index_to_rule.values())
 
         ioc = self.ioc_extractor.extract_iocs(markdown)
-        if ioc.ip_addresses or ioc.user_agents:
+        if ioc and (ioc.ip_addresses or ioc.user_agents):
             for index, rule in enumerate(rules):
                 try:
                     if ioc.ip_addresses:

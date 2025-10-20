@@ -1,0 +1,18 @@
+2025-10-08 14:16:42,955 - INFO - 22872 - Processing https://sysdig.com/blog/cloud-breach-terraform-data-theft/
+2025-10-08 14:16:42,955 - INFO - 22872 - 	Preprocessing OSCTI
+2025-10-08 14:16:42,956 - INFO - 22872 - 		Downloading HTML
+2025-10-08 14:16:42,956 - INFO - 22872 - 			Initializing Chrome web driver
+2025-10-08 14:16:46,671 - INFO - 22872 - 			Fetching website
+2025-10-08 14:16:48,624 - INFO - 22872 - 			Scrolling down to the bottom of the page
+2025-10-08 14:16:49,648 - INFO - 22872 - 			Waiting for page to fully load
+2025-10-08 14:16:53,961 - INFO - 22872 - 			Extracting relevant element
+2025-10-08 14:16:56,335 - INFO - 22872 - 		Parsing HTML
+2025-10-08 14:16:56,373 - INFO - 22872 - 			Cleaning HTML
+2025-10-08 14:16:56,377 - INFO - 22872 - 			Fixing HTML structure
+2025-10-08 14:16:56,392 - INFO - 22872 - 			Filtering HTML elements
+2025-10-08 14:16:56,402 - INFO - 22872 - 			Parsing HTML
+2025-10-08 14:16:56,414 - INFO - 22872 - 			Refining Markdown
+2025-10-08 14:16:56,415 - INFO - 22872 - 		Splitting Markdown to paragraphs
+2025-10-08 14:16:56,415 - INFO - 22872 - 		Splitting Markdown and paragraphs to attack cases
+2025-10-08 14:16:56,726 - INFO - 22872 - 		Enhancing paragraphs with parent headings
+2025-10-08 14:16:56,726 - INFO - 22872 - 		Analyzing images

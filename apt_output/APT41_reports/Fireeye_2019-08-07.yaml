@@ -1,0 +1,94 @@
+-   title: AWS IAM Account Information Discovery Activities
+    status: experimental
+    description: Detects usage of IAM actions associated with discovering user, role, and access key information, often used by adversaries to understand permissions and identity access configurations.
+    references:
+        - APT41 Reports\Fireeye_2019-08-07.pdf
+    author: LLMCloudHunter
+    date: 2025/10/20
+    tags:
+        - attack.t1087
+        - attack.t1087.004
+    logsource:
+        product: aws
+        service: cloudtrail
+    detection:
+        list_identity_info:
+            eventSource: iam.amazonaws.com
+            eventName:
+                - ListUsers
+                - ListRoles
+                - ListAccessKeys
+        get_identity_info:
+            eventSource: iam.amazonaws.com
+            eventName:
+                - GetUser
+                - GetRole
+                - GetAccessKeyLastUsed
+        condition: list_identity_info or get_identity_info
+    falsepositives:
+        - Legitimate administrative IAM audits or compliance checks
+    level: medium
+-   title: AWS IAM Permission Group Discovery Activities
+    status: experimental
+    description: Detects calls to IAM APIs for listing IAM groups which may indicate enumeration of group-based access structures.
+    references:
+        - APT41 Reports\Fireeye_2019-08-07.pdf
+    author: LLMCloudHunter
+    date: 2025/10/20
+    tags:
+        - attack.t1069
+        - attack.t1069.003
+    logsource:
+        product: aws
+        service: cloudtrail
+    detection:
+        selection:
+            eventSource: iam.amazonaws.com
+            eventName: ListGroups
+        condition: selection
+    falsepositives:
+        - Automated IAM synchronization or reporting tools
+    level: low
+-   title: AWS IAM Cloud Infrastructure Discovery Activities
+    status: experimental
+    description: Detects retrieval of IAM policies and policy attachments which may indicate attempts to map IAM permissions and access rights.
+    references:
+        - APT41 Reports\Fireeye_2019-08-07.pdf
+    author: LLMCloudHunter
+    date: 2025/10/20
+    tags:
+        - attack.t1580
+    logsource:
+        product: aws
+        service: cloudtrail
+    detection:
+        policy_listing:
+            eventSource: iam.amazonaws.com
+            eventName: ListPolicies
+        user_policy_listing:
+            eventSource: iam.amazonaws.com
+            eventName:
+                - ListAttachedUserPolicies
+                - ListUserPolicies
+        group_policy_listing:
+            eventSource: iam.amazonaws.com
+            eventName:
+                - ListGroupPolicies
+                - ListAttachedGroupPolicies
+        role_policy_listing:
+            eventSource: iam.amazonaws.com
+            eventName:
+                - ListRolePolicies
+                - ListAttachedRolePolicies
+        policy_retrieval:
+            eventSource: iam.amazonaws.com
+            eventName:
+                - GetPolicy
+                - GetPolicyVersion
+                - GetUserPolicy
+                - GetGroupPolicy
+                - GetRolePolicy
+        condition: policy_listing or user_policy_listing or group_policy_listing or role_policy_listing or policy_retrieval
+    falsepositives:
+        - IAM policy audit or configuration management tools
+    level: low

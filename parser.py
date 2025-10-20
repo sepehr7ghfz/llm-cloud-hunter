@@ -936,6 +936,10 @@ class Parser:
     def _fix_headings(markdown):
         headings = re.findall(r'^#+ .+$', markdown, re.MULTILINE)
 
+        # Handle case where no headings are found
+        if not headings:
+            return markdown
+            
         hashes_to_balance = len(headings[0].split()[0]) - 1
         if hashes_to_balance > 0:
             for i in range(len(headings)):

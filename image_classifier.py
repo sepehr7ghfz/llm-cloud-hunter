@@ -1,4 +1,6 @@
 import os
+import time
+import random
 from openai import OpenAI
 import logging
 from pydantic import BaseModel
@@ -37,10 +39,21 @@ class ImageClassifier:
     def classify_image(self, paragraph: str, number_of_images: int, image_index: int, image_url: str) -> ImageClassification | None:
         messages = ImageClassifier._generate_image_classification_messages(paragraph, number_of_images, image_index, image_url)
 
-        try:
-            response = self._send_image_classification_request(messages)
-        except Exception as e:
-            logging.error(f"Error classifying image: {e}")
-            return None
-
-        return response.choices[0].message.parsed
+        max_retries = 3
+        base_delay = 1
+        
+        for attempt in range(max_retries):
+            try:
+                response = self._send_image_classification_request(messages)
+                return response.choices[0].message.parsed
+            except Exception as e:
+                if "rate_limit_exceeded" in str(e) and attempt < max_retries - 1:
+                    # Exponential backoff with jitter for rate limit errors
+                    delay = base_delay * (2 ** attempt) + random.uniform(0, 1)
+                    logging.warning(f"Rate limit hit during image classification, retrying in {delay:.2f} seconds (attempt {attempt + 1}/{max_retries})")
+                    time.sleep(delay)
+                    continue
+                else:
+                    logging.error(f"Error classifying image (attempt {attempt + 1}/{max_retries}): {e}")
+                    if attempt == max_retries - 1:
+                        return None

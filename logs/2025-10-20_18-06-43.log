@@ -1,0 +1,24 @@
+2025-10-20 18:06:46,834 - INFO - 27624 - Processing PDF file: C:\Users\umroot\Documents\llm-cloud-hunter\cloud-security-threat-report.pdf
+2025-10-20 18:06:46,835 - INFO - 27624 - 	Preprocessing OSCTI
+2025-10-20 18:06:46,835 - INFO - 27624 - 		Downloading PDF
+2025-10-20 18:06:46,835 - INFO - 27624 - 			Processing PDF file: cloud-security-threat-report.pdf
+2025-10-20 18:06:46,836 - INFO - 27624 - 			Opening PDF file: cloud-security-threat-report.pdf
+2025-10-20 18:06:46,839 - INFO - 27624 - 			Processing page 1/12
+2025-10-20 18:06:47,187 - INFO - 27624 - 			Processing page 2/12
+2025-10-20 18:06:47,195 - INFO - 27624 - 			Processing page 3/12
+2025-10-20 18:06:47,226 - INFO - 27624 - 			Processing page 4/12
+2025-10-20 18:06:47,254 - INFO - 27624 - 			Processing page 5/12
+2025-10-20 18:06:47,276 - INFO - 27624 - 			Processing page 6/12
+2025-10-20 18:06:47,314 - INFO - 27624 - 			Processing page 7/12
+2025-10-20 18:06:47,352 - INFO - 27624 - 			Processing page 8/12
+2025-10-20 18:06:47,383 - INFO - 27624 - 			Processing page 9/12
+2025-10-20 18:06:47,422 - INFO - 27624 - 			Processing page 10/12
+2025-10-20 18:06:47,444 - INFO - 27624 - 			Processing page 11/12
+2025-10-20 18:06:47,473 - INFO - 27624 - 			Processing page 12/12
+2025-10-20 18:06:47,500 - INFO - 27624 - 			Successfully processed PDF with 12 pages
+2025-10-20 18:06:47,501 - INFO - 27624 - 		Parsing HTML
+2025-10-20 18:06:47,517 - INFO - 27624 - 			Cleaning HTML
+2025-10-20 18:06:47,518 - INFO - 27624 - 			Fixing HTML structure
+2025-10-20 18:06:47,518 - INFO - 27624 - 			Filtering HTML elements
+2025-10-20 18:06:47,531 - INFO - 27624 - 			Parsing HTML
+2025-10-20 18:06:47,569 - INFO - 27624 - 			Refining Markdown

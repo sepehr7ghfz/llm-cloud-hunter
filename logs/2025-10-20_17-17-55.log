@@ -1,0 +1,42 @@
+2025-10-20 17:17:58,554 - INFO - 6148 - Processing PDF file: C:\Users\umroot\Documents\llm-cloud-hunter\ground_truth\markdowns\anatomy_of_attack_exposed_keys_to_crypto_mining.pdf
+2025-10-20 17:17:58,555 - INFO - 6148 - 	Preprocessing OSCTI
+2025-10-20 17:17:58,555 - INFO - 6148 - 		Downloading PDF
+2025-10-20 17:17:58,556 - INFO - 6148 - 			Processing PDF file: anatomy_of_attack_exposed_keys_to_crypto_mining.pdf
+2025-10-20 17:17:58,556 - INFO - 6148 - 			Opening PDF file: anatomy_of_attack_exposed_keys_to_crypto_mining.pdf
+2025-10-20 17:17:58,560 - INFO - 6148 - 			Processing page 1/2
+2025-10-20 17:17:58,579 - INFO - 6148 - 			Processing page 2/2
+2025-10-20 17:17:58,581 - INFO - 6148 - 			Successfully processed PDF with 2 pages
+2025-10-20 17:17:58,581 - INFO - 6148 - 		Parsing HTML
+2025-10-20 17:17:58,583 - INFO - 6148 - 			Cleaning HTML
+2025-10-20 17:17:58,583 - INFO - 6148 - 			Fixing HTML structure
+2025-10-20 17:17:58,584 - INFO - 6148 - 			Filtering HTML elements
+2025-10-20 17:17:58,585 - INFO - 6148 - 			Parsing HTML
+2025-10-20 17:17:58,588 - INFO - 6148 - 			Refining Markdown
+2025-10-20 17:17:58,589 - INFO - 6148 - 		Splitting Markdown to paragraphs
+2025-10-20 17:17:58,589 - INFO - 6148 - 		Splitting Markdown and paragraphs to attack cases
+2025-10-20 17:17:58,970 - INFO - 6148 - 		Enhancing paragraphs with parent headings
+2025-10-20 17:17:58,970 - INFO - 6148 - 		Analyzing images
+2025-10-20 17:17:58,971 - INFO - 6148 - 		Filtering paragraphs
+2025-10-20 17:17:58,978 - INFO - 26396 - 	Processing paragraphs
+2025-10-20 17:18:00,097 - INFO - 26412 - Retrying request to /chat/completions in 0.474356 seconds
+2025-10-20 17:18:00,690 - INFO - 26412 - Retrying request to /chat/completions in 0.975790 seconds
+2025-10-20 17:18:01,247 - INFO - 18000 - Retrying request to /chat/completions in 0.453808 seconds
+2025-10-20 17:18:03,438 - INFO - 12212 - Retrying request to /chat/completions in 0.395854 seconds
+2025-10-20 17:18:03,927 - INFO - 12212 - Retrying request to /chat/completions in 8.234000 seconds
+2025-10-20 17:18:04,508 - INFO - 18000 - Retrying request to /chat/completions in 0.448875 seconds
+2025-10-20 17:18:06,415 - INFO - 26412 - Retrying request to /chat/completions in 4.562000 seconds
+2025-10-20 17:18:06,903 - WARNING - 18000 - Invalid TTP: attack.ta0007
+2025-10-20 17:18:12,126 - INFO - 26412 - Retrying request to /chat/completions in 4.562000 seconds
+2025-10-20 17:18:12,368 - ERROR - 12212 - Error extracting TTPs: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 30000, Used 30000, Requested 4184. Please try again in 8.368s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:18:16,770 - INFO - 26412 - Retrying request to /chat/completions in 0.866564 seconds
+2025-10-20 17:18:17,731 - ERROR - 26412 - Error extracting implicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 30000, Used 30000, Requested 2281. Please try again in 4.562s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:18:17,966 - INFO - 26412 - Retrying request to /chat/completions in 8.016000 seconds
+2025-10-20 17:18:26,124 - INFO - 26412 - Retrying request to /chat/completions in 0.158000 seconds
+2025-10-20 17:18:27,795 - INFO - 26412 - Retrying request to /chat/completions in 1.934000 seconds
+2025-10-20 17:18:29,937 - INFO - 26412 - Retrying request to /chat/completions in 0.850178 seconds
+2025-10-20 17:18:31,231 - INFO - 26412 - Retrying request to /chat/completions in 0.472047 seconds
+2025-10-20 17:18:33,265 - WARNING - 26412 - Invalid TTP: attack.ta0005
+2025-10-20 17:18:33,267 - INFO - 26396 - 	Processing rules
+2025-10-20 17:18:33,422 - INFO - 14424 - Retrying request to /chat/completions in 1.544000 seconds
+2025-10-20 17:18:33,426 - INFO - 27636 - Retrying request to /chat/completions in 1.558000 seconds
+2025-10-20 17:18:37,129 - INFO - 26396 - 	Adding metadata to rules

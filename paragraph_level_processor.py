@@ -21,10 +21,17 @@ class ParagraphLevelProcessor:
             return None
 
         implicit_event_to_source = self.implicit_api_call_extractor.extract_implicit_api_calls(paragraph, explicit_event_to_source)
+        # Handle case where implicit extraction returns None
+        if implicit_event_to_source is None:
+            implicit_event_to_source = {}
         final_event_to_source = {**explicit_event_to_source, **implicit_event_to_source}
         event_to_ttps = self.ttp_extractor.classify_api_call_ttp(final_event_to_source, paragraph)
 
         try:
+            # Handle case where TTP extraction returns None
+            if event_to_ttps is None:
+                event_to_ttps = {}
+            
             # Normalize keys in final_event_to_source and event_to_ttps
             final_event_to_source = {self._normalize_key(key): value for key, value in final_event_to_source.items()}
             event_to_ttps = {self._normalize_key(key): value for key, value in event_to_ttps.items()}

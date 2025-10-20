@@ -1,0 +1,29 @@
+2025-10-08 13:59:58,085 - INFO - 11736 - Processing https://sysdig.com/blog/cloud-breach-terraform-data-theft/
+2025-10-08 13:59:58,086 - INFO - 11736 - 	Preprocessing OSCTI
+2025-10-08 13:59:58,086 - INFO - 11736 - 		Downloading HTML
+2025-10-08 13:59:58,087 - INFO - 11736 - 			Initializing Chrome web driver
+2025-10-08 14:00:05,113 - INFO - 11736 - 			Fetching website
+2025-10-08 14:00:07,365 - INFO - 11736 - 			Scrolling down to the bottom of the page
+2025-10-08 14:00:08,384 - INFO - 11736 - 			Waiting for page to fully load
+2025-10-08 14:00:12,675 - INFO - 11736 - 			Extracting relevant element
+2025-10-08 14:00:15,055 - INFO - 11736 - 		Parsing HTML
+2025-10-08 14:00:15,072 - INFO - 11736 - 			Cleaning HTML
+2025-10-08 14:00:15,080 - INFO - 11736 - 			Fixing HTML structure
+2025-10-08 14:00:15,108 - INFO - 11736 - 			Filtering HTML elements
+2025-10-08 14:00:15,120 - INFO - 11736 - 			Parsing HTML
+2025-10-08 14:00:15,133 - INFO - 11736 - 			Refining Markdown
+2025-10-08 14:00:15,134 - INFO - 11736 - 		Splitting Markdown to paragraphs
+2025-10-08 14:00:15,134 - INFO - 11736 - 		Splitting Markdown and paragraphs to attack cases
+2025-10-08 14:00:16,688 - INFO - 11736 - 		Enhancing paragraphs with parent headings
+2025-10-08 14:00:16,688 - INFO - 11736 - 		Analyzing images
+2025-10-08 14:00:23,447 - INFO - 10760 - Retrying request to /chat/completions in 2.060000 seconds
+2025-10-08 14:00:25,747 - INFO - 14372 - Retrying request to /chat/completions in 2.416000 seconds
+2025-10-08 14:00:26,773 - INFO - 1568 - Retrying request to /chat/completions in 1.156000 seconds
+2025-10-08 14:00:26,835 - INFO - 10760 - Retrying request to /chat/completions in 1.128000 seconds
+2025-10-08 14:00:28,101 - INFO - 1568 - Retrying request to /chat/completions in 2.112000 seconds
+2025-10-08 14:00:28,267 - INFO - 14372 - Retrying request to /chat/completions in 1.981000 seconds
+2025-10-08 14:00:28,386 - INFO - 22740 - Retrying request to /chat/completions in 2.058000 seconds
+2025-10-08 14:00:30,338 - ERROR - 1568 - Error transcribing image: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 30000, Used 30000, Requested 1183. Please try again in 2.366s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-08 14:00:30,366 - ERROR - 14372 - Error transcribing image: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 30000, Used 30000, Requested 1208. Please try again in 2.416s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-08 14:00:30,564 - INFO - 22740 - Retrying request to /chat/completions in 2.942000 seconds
+2025-10-08 14:00:33,601 - ERROR - 22740 - Error transcribing image: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 30000, Used 28661, Requested 1471. Please try again in 264ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}

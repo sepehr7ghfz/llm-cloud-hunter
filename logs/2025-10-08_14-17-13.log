@@ -1,0 +1,25 @@
+2025-10-08 14:17:15,864 - INFO - 14240 - Processing https://sysdig.com/blog/cloud-breach-terraform-data-theft/
+2025-10-08 14:17:15,864 - INFO - 14240 - 	Preprocessing OSCTI
+2025-10-08 14:17:15,864 - INFO - 14240 - 		Downloading HTML
+2025-10-08 14:17:15,865 - INFO - 14240 - 			Initializing Chrome web driver
+2025-10-08 14:17:18,975 - INFO - 14240 - 			Fetching website
+2025-10-08 14:17:20,896 - INFO - 14240 - 			Scrolling down to the bottom of the page
+2025-10-08 14:17:21,917 - INFO - 14240 - 			Waiting for page to fully load
+2025-10-08 14:17:26,285 - INFO - 14240 - 			Extracting relevant element
+2025-10-08 14:17:28,682 - INFO - 14240 - 		Parsing HTML
+2025-10-08 14:17:28,722 - INFO - 14240 - 			Cleaning HTML
+2025-10-08 14:17:28,726 - INFO - 14240 - 			Fixing HTML structure
+2025-10-08 14:17:28,741 - INFO - 14240 - 			Filtering HTML elements
+2025-10-08 14:17:28,751 - INFO - 14240 - 			Parsing HTML
+2025-10-08 14:17:28,763 - INFO - 14240 - 			Refining Markdown
+2025-10-08 14:17:28,764 - INFO - 14240 - 		Splitting Markdown to paragraphs
+2025-10-08 14:17:28,764 - INFO - 14240 - 		Splitting Markdown and paragraphs to attack cases
+2025-10-08 14:17:29,110 - INFO - 14240 - 		Enhancing paragraphs with parent headings
+2025-10-08 14:17:29,111 - INFO - 14240 - 		Analyzing images
+2025-10-08 14:17:35,244 - INFO - 22820 - Retrying request to /chat/completions in 1.436000 seconds
+2025-10-08 14:17:35,263 - INFO - 23108 - Retrying request to /chat/completions in 2.324000 seconds
+2025-10-08 14:17:36,534 - INFO - 16656 - Retrying request to /chat/completions in 2.392000 seconds
+2025-10-08 14:17:36,793 - INFO - 22820 - Retrying request to /chat/completions in 2.942000 seconds
+2025-10-08 14:17:37,709 - INFO - 23108 - Retrying request to /chat/completions in 3.990000 seconds
+2025-10-08 14:17:39,921 - ERROR - 22820 - Error transcribing image: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 30000, Used 30000, Requested 1471. Please try again in 2.942s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-08 14:17:41,784 - ERROR - 23108 - Error transcribing image: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 30000, Used 30000, Requested 1995. Please try again in 3.99s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}

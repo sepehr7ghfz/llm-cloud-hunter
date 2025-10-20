@@ -1,4 +1,5 @@
 import time
+import os
 from selenium import webdriver
 from selenium.common import WebDriverException
 from selenium.webdriver.chrome.options import Options
@@ -7,9 +8,33 @@ from webdriver_manager.chrome import ChromeDriverManager
 from selenium.webdriver.common.by import By
 import logging
 
+from pdf_processor import PDFProcessor
+
 
 class Downloader:
     # TODO: Handle anchor ('#') references in URLs (take only the referenced part) - e.g. 'https://wikileaks.org/vault7/#Pandemic'
+
+    @staticmethod
+    def fetch_content(source: str) -> str | None:
+        """
+        Fetch content from either a URL or PDF file path.
+        Automatically detects the source type and processes accordingly.
+        """
+        # Check if source is a local PDF file
+        if os.path.isfile(source) and source.lower().endswith('.pdf'):
+            return Downloader.fetch_pdf(source)
+        # Otherwise treat as URL
+        else:
+            return Downloader.fetch_website(source)
+    
+    @staticmethod
+    def fetch_pdf(pdf_path: str) -> str | None:
+        """
+        Extract content from a PDF file.
+        """
+        logging.info(f'\t\t\tProcessing PDF file: {os.path.basename(pdf_path)}')
+        pdf_processor = PDFProcessor()
+        return pdf_processor.extract_text_and_images(pdf_path)
 
     @staticmethod
     def fetch_website(url: str) -> str | None:

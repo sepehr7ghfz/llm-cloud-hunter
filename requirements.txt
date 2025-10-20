@@ -6,3 +6,8 @@ python-dotenv
 selenium
 tiktoken
 webdriver-manager
+PyPDF2
+pdfplumber
+pillow
+fitz
+pymupdf

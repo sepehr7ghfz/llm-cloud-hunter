@@ -1,0 +1,31 @@
+2025-10-20 18:11:58,490 - INFO - 19124 - Processing PDF file: C:\Users\umroot\Documents\llm-cloud-hunter\cloud-security-threat-report.pdf
+2025-10-20 18:11:58,492 - INFO - 19124 - 	Preprocessing OSCTI
+2025-10-20 18:11:58,492 - INFO - 19124 - 		Downloading PDF
+2025-10-20 18:11:58,493 - INFO - 19124 - 			Processing PDF file: cloud-security-threat-report.pdf
+2025-10-20 18:11:58,493 - INFO - 19124 - 			Opening PDF file: cloud-security-threat-report.pdf
+2025-10-20 18:11:58,497 - INFO - 19124 - 			Processing page 1/12
+2025-10-20 18:11:58,778 - INFO - 19124 - 			Processing page 2/12
+2025-10-20 18:11:58,786 - INFO - 19124 - 			Processing page 3/12
+2025-10-20 18:11:58,818 - INFO - 19124 - 			Processing page 4/12
+2025-10-20 18:11:58,844 - INFO - 19124 - 			Processing page 5/12
+2025-10-20 18:11:58,864 - INFO - 19124 - 			Processing page 6/12
+2025-10-20 18:11:58,901 - INFO - 19124 - 			Processing page 7/12
+2025-10-20 18:11:58,965 - INFO - 19124 - 			Processing page 8/12
+2025-10-20 18:11:59,026 - INFO - 19124 - 			Processing page 9/12
+2025-10-20 18:11:59,079 - INFO - 19124 - 			Processing page 10/12
+2025-10-20 18:11:59,116 - INFO - 19124 - 			Processing page 11/12
+2025-10-20 18:11:59,144 - INFO - 19124 - 			Processing page 12/12
+2025-10-20 18:11:59,170 - INFO - 19124 - 			Successfully processed PDF with 12 pages
+2025-10-20 18:11:59,171 - INFO - 19124 - 		Parsing HTML
+2025-10-20 18:11:59,188 - INFO - 19124 - 			Cleaning HTML
+2025-10-20 18:11:59,188 - INFO - 19124 - 			Fixing HTML structure
+2025-10-20 18:11:59,189 - INFO - 19124 - 			Filtering HTML elements
+2025-10-20 18:11:59,202 - INFO - 19124 - 			Parsing HTML
+2025-10-20 18:11:59,238 - INFO - 19124 - 			Refining Markdown
+2025-10-20 18:11:59,260 - INFO - 19124 - 		Splitting Markdown to paragraphs
+2025-10-20 18:11:59,262 - INFO - 19124 - 		Splitting Markdown and paragraphs to attack cases
+2025-10-20 18:12:00,756 - INFO - 19124 - 		Enhancing paragraphs with parent headings
+2025-10-20 18:12:00,756 - INFO - 19124 - 		Analyzing images
+2025-10-20 18:12:00,756 - INFO - 19124 - 		Filtering paragraphs
+2025-10-20 18:12:01,807 - INFO - 15856 - 	Processing paragraphs
+2025-10-20 18:12:01,808 - WARNING - 15856 - No rules generated from paragraphs

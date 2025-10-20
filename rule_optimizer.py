@@ -46,6 +46,10 @@ class RuleOptimizer:
         return rule
 
     def optimize_rules(self, rules: dict | list[dict]) -> list[dict] | None:
+        if rules is None:
+            logging.warning("No rules provided to optimize")
+            return None
+            
         if isinstance(rules, dict):
             rules = [rules]
 

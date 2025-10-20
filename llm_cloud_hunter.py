@@ -15,6 +15,10 @@ class LLMCloudHunter:
 
     @staticmethod
     def _add_metadata(rules: dict | list[dict], reference: str) -> dict | list[dict]:
+        if rules is None:
+            logging.warning("No rules provided to add metadata")
+            return None
+            
         if isinstance(rules, dict):
             rules = [rules]
 
@@ -41,27 +45,41 @@ class LLMCloudHunter:
 
         return rules
 
-    def _process_attack_case(self, url: str, markdown: str, paragraphs: list[str]) -> dict | list[dict]:
+    def _process_attack_case(self, source: str, markdown: str, paragraphs: list[str]) -> dict | list[dict]:
         logging.info(f'\tProcessing paragraphs')
         rules = self.paragraph_level_processor.process_paragraphs(paragraphs)
+        if rules is None:
+            logging.warning("No rules generated from paragraphs")
+            return None
+            
         logging.info(f'\tProcessing rules')
         rules = self.oscti_level_processor.process_rules(rules, markdown)
+        if rules is None:
+            logging.warning("No rules after OSCTI processing")
+            return None
+            
         logging.info(f'\tAdding metadata to rules')
-        rules = self._add_metadata(rules, url)
+        rules = self._add_metadata(rules, source)
 
         return rules
 
-    def process_url(self, url: str) -> list[tuple[dict | list[dict], int | None]]:
+    def process_source(self, source: str) -> list[tuple[dict | list[dict], int | None]]:
         result = []
-        logging.info(f'Processing {url}')
+        source_type = "PDF file" if source.lower().endswith('.pdf') else "URL"
+        logging.info(f'Processing {source_type}: {source}')
         logging.info(f'\tPreprocessing OSCTI')
-        attack_cases = self.preprocessor.preprocess_oscti(url)
+        attack_cases = self.preprocessor.preprocess_oscti(source)
 
         with ThreadPoolExecutor() as executor:
-            future_to_attack_case = {executor.submit(self._process_attack_case, url, attack_case[0], attack_case[1]): case_index for case_index, attack_case in enumerate(attack_cases) if attack_case is not None}
+            future_to_attack_case = {executor.submit(self._process_attack_case, source, attack_case[0], attack_case[1]): case_index for case_index, attack_case in enumerate(attack_cases) if attack_case is not None}
             for future in as_completed(future_to_attack_case):
                 case_number = future_to_attack_case[future] + 1 if len(attack_cases) > 1 else None
                 rules = future.result()
                 result.append((rules, case_number))
 
         return result
+    
+    # Keep backward compatibility
+    def process_url(self, url: str) -> list[tuple[dict | list[dict], int | None]]:
+        """Backward compatible method for processing URLs."""
+        return self.process_source(url)

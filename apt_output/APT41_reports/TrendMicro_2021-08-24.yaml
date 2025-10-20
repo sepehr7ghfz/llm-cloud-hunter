@@ -1,0 +1,22 @@
+title: AWS S3 PutObject Activity Indicative of Web Shell or Malware Upload
+status: experimental
+description: Detects the use of PutObject API in AWS S3, which may indicate the upload of a web shell or malware, such as China Chopper or StealthVector, as part of an attack leveraging vulnerabilities like ProxyLogon.
+references:
+    - APT41 Reports\TrendMicro_2021-08-24.pdf
+author: LLMCloudHunter
+date: 2025/10/20
+tags:
+    - attack.execution
+    - attack.t1059
+    - attack.t1059.009
+logsource:
+    product: aws
+    service: cloudtrail
+detection:
+    selection:
+        eventSource: s3.amazonaws.com
+        eventName: PutObject
+    condition: selection
+falsepositives:
+    - Legitimate application uploads or backup processes to S3 buckets
+level: high

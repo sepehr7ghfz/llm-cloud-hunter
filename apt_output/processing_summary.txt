@@ -1,0 +1,12 @@
+APT Reports Processing Summary
+Generated: 2025-10-20 17:36:42
+
+Total files processed: 13
+Rules generated: 2
+No rules generated: 11
+Processing errors: 2
+
+Breakdown by APT Group:
+  APT28: 0/4 (0.0% success rate)
+  APT29: 0/5 (0.0% success rate)
+  APT41: 2/4 (50.0% success rate)

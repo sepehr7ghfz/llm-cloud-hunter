@@ -1,0 +1,197 @@
+2025-10-20 17:35:54,560 - INFO - 10764 - Processing PDF file: C:\Users\umroot\Documents\llm-cloud-hunter\Report-APT-Attacks-Using-Cloud-Storage.pdf
+2025-10-20 17:35:54,561 - INFO - 10764 - 	Preprocessing OSCTI
+2025-10-20 17:35:54,561 - INFO - 10764 - 		Downloading PDF
+2025-10-20 17:35:54,562 - INFO - 10764 - 			Processing PDF file: Report-APT-Attacks-Using-Cloud-Storage.pdf
+2025-10-20 17:35:54,562 - INFO - 10764 - 			Opening PDF file: Report-APT-Attacks-Using-Cloud-Storage.pdf
+2025-10-20 17:35:54,568 - INFO - 10764 - 			Processing page 1/22
+2025-10-20 17:35:54,620 - INFO - 10764 - 			Processing page 2/22
+2025-10-20 17:35:54,640 - INFO - 10764 - 			Processing page 3/22
+2025-10-20 17:35:54,658 - INFO - 10764 - 			Processing page 4/22
+2025-10-20 17:35:54,677 - INFO - 10764 - 			Processing page 5/22
+2025-10-20 17:35:54,693 - INFO - 10764 - 			Processing page 6/22
+2025-10-20 17:35:54,710 - INFO - 10764 - 			Processing page 7/22
+2025-10-20 17:35:54,729 - INFO - 10764 - 			Processing page 8/22
+2025-10-20 17:35:54,746 - INFO - 10764 - 			Processing page 9/22
+2025-10-20 17:35:54,765 - INFO - 10764 - 			Processing page 10/22
+2025-10-20 17:35:54,782 - INFO - 10764 - 			Processing page 11/22
+2025-10-20 17:35:54,800 - INFO - 10764 - 			Processing page 12/22
+2025-10-20 17:35:54,817 - INFO - 10764 - 			Processing page 13/22
+2025-10-20 17:35:54,835 - INFO - 10764 - 			Processing page 14/22
+2025-10-20 17:35:54,853 - INFO - 10764 - 			Processing page 15/22
+2025-10-20 17:35:54,871 - INFO - 10764 - 			Processing page 16/22
+2025-10-20 17:35:54,889 - INFO - 10764 - 			Processing page 17/22
+2025-10-20 17:35:54,941 - INFO - 10764 - 			Processing page 18/22
+2025-10-20 17:35:54,970 - INFO - 10764 - 			Processing page 19/22
+2025-10-20 17:35:54,987 - INFO - 10764 - 			Processing page 20/22
+2025-10-20 17:35:55,005 - INFO - 10764 - 			Processing page 21/22
+2025-10-20 17:35:55,022 - INFO - 10764 - 			Processing page 22/22
+2025-10-20 17:35:55,045 - INFO - 10764 - 			Successfully processed PDF with 22 pages
+2025-10-20 17:35:55,046 - INFO - 10764 - 		Parsing HTML
+2025-10-20 17:35:55,088 - INFO - 10764 - 			Cleaning HTML
+2025-10-20 17:35:55,090 - INFO - 10764 - 			Fixing HTML structure
+2025-10-20 17:35:55,095 - INFO - 10764 - 			Filtering HTML elements
+2025-10-20 17:35:55,115 - INFO - 10764 - 			Parsing HTML
+2025-10-20 17:35:55,255 - INFO - 10764 - 			Refining Markdown
+2025-10-20 17:35:56,989 - INFO - 10764 - 		Splitting Markdown to paragraphs
+2025-10-20 17:35:57,001 - INFO - 10764 - 		Splitting Markdown and paragraphs to attack cases
+2025-10-20 17:35:59,080 - INFO - 10764 - 		Enhancing paragraphs with parent headings
+2025-10-20 17:35:59,117 - INFO - 10764 - 		Analyzing images
+2025-10-20 17:35:59,123 - INFO - 10764 - 		Filtering paragraphs
+2025-10-20 17:36:00,907 - INFO - 11964 - 	Processing paragraphs
+2025-10-20 17:36:01,541 - INFO - 20472 - Retrying request to /chat/completions in 0.035000 seconds
+2025-10-20 17:36:01,564 - INFO - 5676 - Retrying request to /chat/completions in 0.035000 seconds
+2025-10-20 17:36:01,590 - INFO - 2580 - Retrying request to /chat/completions in 0.035000 seconds
+2025-10-20 17:36:01,716 - INFO - 27152 - Retrying request to /chat/completions in 6.544000 seconds
+2025-10-20 17:36:01,737 - INFO - 4192 - Retrying request to /chat/completions in 6.547000 seconds
+2025-10-20 17:36:01,790 - INFO - 27112 - Retrying request to /chat/completions in 3.523000 seconds
+2025-10-20 17:36:01,798 - INFO - 436 - Retrying request to /chat/completions in 3.786000 seconds
+2025-10-20 17:36:01,837 - INFO - 10960 - Retrying request to /chat/completions in 4.935000 seconds
+2025-10-20 17:36:01,946 - INFO - 17404 - Retrying request to /chat/completions in 0.035000 seconds
+2025-10-20 17:36:02,014 - INFO - 5264 - Retrying request to /chat/completions in 0.036000 seconds
+2025-10-20 17:36:02,028 - ERROR - 25184 - Error extracting explicit API calls: Error code: 400 - {'error': {'message': "This model's maximum context length is 128000 tokens. However, your messages resulted in 132463 tokens. Please reduce the length of the messages.", 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+2025-10-20 17:36:02,029 - INFO - 23440 - Retrying request to /chat/completions in 0.035000 seconds
+2025-10-20 17:36:02,108 - INFO - 25184 - Retrying request to /chat/completions in 0.078000 seconds
+2025-10-20 17:36:02,474 - INFO - 22476 - Retrying request to /chat/completions in 0.078000 seconds
+2025-10-20 17:36:02,516 - INFO - 5264 - Retrying request to /chat/completions in 0.036000 seconds
+2025-10-20 17:36:02,538 - INFO - 5676 - Retrying request to /chat/completions in 0.035000 seconds
+2025-10-20 17:36:02,571 - INFO - 19100 - Retrying request to /chat/completions in 0.035000 seconds
+2025-10-20 17:36:02,642 - INFO - 20472 - Retrying request to /chat/completions in 0.035000 seconds
+2025-10-20 17:36:02,657 - INFO - 22476 - Retrying request to /chat/completions in 0.078000 seconds
+2025-10-20 17:36:02,710 - INFO - 23440 - Retrying request to /chat/completions in 0.035000 seconds
+2025-10-20 17:36:02,733 - INFO - 5264 - Retrying request to /chat/completions in 0.036000 seconds
+2025-10-20 17:36:02,734 - INFO - 19100 - Retrying request to /chat/completions in 0.035000 seconds
+2025-10-20 17:36:02,753 - INFO - 25184 - Retrying request to /chat/completions in 0.078000 seconds
+2025-10-20 17:36:02,843 - ERROR - 22476 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 592. Please try again in 78ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:02,895 - ERROR - 19100 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 266. Please try again in 35ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:02,963 - INFO - 21844 - Retrying request to /chat/completions in 0.035000 seconds
+2025-10-20 17:36:02,971 - INFO - 25184 - Retrying request to /chat/completions in 0.078000 seconds
+2025-10-20 17:36:03,086 - INFO - 2580 - Retrying request to /chat/completions in 0.035000 seconds
+2025-10-20 17:36:03,097 - INFO - 19100 - Retrying request to /chat/completions in 0.038000 seconds
+2025-10-20 17:36:03,202 - INFO - 21844 - Retrying request to /chat/completions in 0.035000 seconds
+2025-10-20 17:36:03,238 - ERROR - 25184 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 586. Please try again in 78ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:03,320 - INFO - 2580 - Retrying request to /chat/completions in 0.035000 seconds
+2025-10-20 17:36:03,361 - INFO - 20472 - Retrying request to /chat/completions in 0.065000 seconds
+2025-10-20 17:36:03,380 - INFO - 22476 - Retrying request to /chat/completions in 6.602000 seconds
+2025-10-20 17:36:03,432 - INFO - 5676 - Retrying request to /chat/completions in 0.035000 seconds
+2025-10-20 17:36:03,434 - INFO - 5264 - Retrying request to /chat/completions in 0.067000 seconds
+2025-10-20 17:36:03,442 - INFO - 17404 - Retrying request to /chat/completions in 0.038000 seconds
+2025-10-20 17:36:03,481 - ERROR - 21844 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 266. Please try again in 35ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:03,497 - INFO - 25184 - Retrying request to /chat/completions in 0.038000 seconds
+2025-10-20 17:36:03,550 - ERROR - 2580 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 266. Please try again in 35ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:03,604 - INFO - 18080 - Retrying request to /chat/completions in 0.035000 seconds
+2025-10-20 17:36:03,643 - INFO - 20472 - Retrying request to /chat/completions in 0.065000 seconds
+2025-10-20 17:36:03,722 - INFO - 5676 - Retrying request to /chat/completions in 0.035000 seconds
+2025-10-20 17:36:03,725 - INFO - 17404 - Retrying request to /chat/completions in 0.038000 seconds
+2025-10-20 17:36:03,740 - INFO - 5264 - Retrying request to /chat/completions in 0.067000 seconds
+2025-10-20 17:36:03,785 - INFO - 2580 - Retrying request to /chat/completions in 0.038000 seconds
+2025-10-20 17:36:03,807 - INFO - 25184 - Retrying request to /chat/completions in 0.038000 seconds
+2025-10-20 17:36:03,850 - INFO - 18080 - Retrying request to /chat/completions in 0.035000 seconds
+2025-10-20 17:36:03,889 - INFO - 23440 - Retrying request to /chat/completions in 6.548000 seconds
+2025-10-20 17:36:03,925 - ERROR - 20472 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 489. Please try again in 65ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:03,951 - INFO - 19100 - Retrying request to /chat/completions in 0.038000 seconds
+2025-10-20 17:36:03,994 - ERROR - 5676 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 266. Please try again in 35ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:04,023 - ERROR - 17404 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 285. Please try again in 38ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:04,032 - ERROR - 5264 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 504. Please try again in 67ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:04,049 - INFO - 2580 - Retrying request to /chat/completions in 0.038000 seconds
+2025-10-20 17:36:04,119 - ERROR - 18080 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 266. Please try again in 35ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:04,138 - ERROR - 25184 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 285. Please try again in 38ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:04,160 - INFO - 20472 - Retrying request to /chat/completions in 0.035000 seconds
+2025-10-20 17:36:04,223 - INFO - 5676 - Retrying request to /chat/completions in 0.060000 seconds
+2025-10-20 17:36:04,239 - INFO - 19100 - Retrying request to /chat/completions in 0.038000 seconds
+2025-10-20 17:36:04,241 - INFO - 5264 - Retrying request to /chat/completions in 0.035000 seconds
+2025-10-20 17:36:04,250 - INFO - 17404 - Retrying request to /chat/completions in 0.038000 seconds
+2025-10-20 17:36:04,301 - ERROR - 2580 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 285. Please try again in 38ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:04,404 - INFO - 25184 - Retrying request to /chat/completions in 0.038000 seconds
+2025-10-20 17:36:04,418 - INFO - 18080 - Retrying request to /chat/completions in 6.604000 seconds
+2025-10-20 17:36:04,426 - INFO - 20472 - Retrying request to /chat/completions in 0.035000 seconds
+2025-10-20 17:36:04,477 - ERROR - 19100 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 285. Please try again in 38ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:04,502 - INFO - 5264 - Retrying request to /chat/completions in 0.035000 seconds
+2025-10-20 17:36:04,505 - INFO - 17404 - Retrying request to /chat/completions in 0.038000 seconds
+2025-10-20 17:36:04,508 - INFO - 5676 - Retrying request to /chat/completions in 0.060000 seconds
+2025-10-20 17:36:04,522 - ERROR - 21844 - Error extracting explicit API calls: Error code: 400 - {'error': {'message': "This model's maximum context length is 128000 tokens. However, your messages resulted in 132666 tokens. Please reduce the length of the messages.", 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+2025-10-20 17:36:04,530 - INFO - 2580 - Retrying request to /chat/completions in 0.035000 seconds
+2025-10-20 17:36:04,628 - INFO - 21844 - Retrying request to /chat/completions in 0.038000 seconds
+2025-10-20 17:36:04,632 - INFO - 25184 - Retrying request to /chat/completions in 0.038000 seconds
+2025-10-20 17:36:04,633 - ERROR - 20472 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 266. Please try again in 35ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:04,645 - ERROR - 17404 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 285. Please try again in 38ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:04,653 - ERROR - 5264 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 266. Please try again in 35ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:04,673 - ERROR - 5676 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 456. Please try again in 60ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:04,680 - INFO - 19100 - Retrying request to /chat/completions in 6.600000 seconds
+2025-10-20 17:36:04,699 - INFO - 2580 - Retrying request to /chat/completions in 0.035000 seconds
+2025-10-20 17:36:04,756 - INFO - 20472 - Retrying request to /chat/completions in 0.035000 seconds
+2025-10-20 17:36:04,757 - INFO - 17404 - Retrying request to /chat/completions in 0.055000 seconds
+2025-10-20 17:36:04,788 - INFO - 5264 - Retrying request to /chat/completions in 0.038000 seconds
+2025-10-20 17:36:04,797 - INFO - 21844 - Retrying request to /chat/completions in 0.038000 seconds
+2025-10-20 17:36:04,810 - INFO - 5676 - Retrying request to /chat/completions in 0.035000 seconds
+2025-10-20 17:36:04,907 - INFO - 20472 - Retrying request to /chat/completions in 0.035000 seconds
+2025-10-20 17:36:04,935 - INFO - 17404 - Retrying request to /chat/completions in 0.055000 seconds
+2025-10-20 17:36:04,937 - INFO - 5676 - Retrying request to /chat/completions in 0.035000 seconds
+2025-10-20 17:36:04,953 - ERROR - 21844 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 285. Please try again in 38ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:04,969 - INFO - 5264 - Retrying request to /chat/completions in 0.038000 seconds
+2025-10-20 17:36:05,059 - ERROR - 5676 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 266. Please try again in 35ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:05,066 - ERROR - 20472 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 266. Please try again in 35ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:05,086 - ERROR - 17404 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 419. Please try again in 55ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:05,104 - ERROR - 5264 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 285. Please try again in 38ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:05,193 - INFO - 17404 - Retrying request to /chat/completions in 0.035000 seconds
+2025-10-20 17:36:05,228 - INFO - 5676 - Retrying request to /chat/completions in 0.036000 seconds
+2025-10-20 17:36:05,286 - INFO - 25184 - Retrying request to /chat/completions in 0.038000 seconds
+2025-10-20 17:36:05,324 - INFO - 17404 - Retrying request to /chat/completions in 0.035000 seconds
+2025-10-20 17:36:05,330 - INFO - 21844 - Retrying request to /chat/completions in 13.090000 seconds
+2025-10-20 17:36:05,383 - INFO - 5264 - Retrying request to /chat/completions in 6.546000 seconds
+2025-10-20 17:36:05,413 - INFO - 5676 - Retrying request to /chat/completions in 0.036000 seconds
+2025-10-20 17:36:05,483 - INFO - 25184 - Retrying request to /chat/completions in 0.038000 seconds
+2025-10-20 17:36:05,570 - INFO - 27112 - Retrying request to /chat/completions in 6.546000 seconds
+2025-10-20 17:36:05,578 - ERROR - 5676 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 274. Please try again in 36ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:05,622 - ERROR - 25184 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 285. Please try again in 38ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:05,766 - INFO - 5676 - Retrying request to /chat/completions in 6.546000 seconds
+2025-10-20 17:36:05,786 - INFO - 436 - Retrying request to /chat/completions in 6.546000 seconds
+2025-10-20 17:36:05,839 - INFO - 25184 - Retrying request to /chat/completions in 6.546000 seconds
+2025-10-20 17:36:05,993 - INFO - 2580 - Retrying request to /chat/completions in 0.035000 seconds
+2025-10-20 17:36:06,166 - INFO - 2580 - Retrying request to /chat/completions in 0.035000 seconds
+2025-10-20 17:36:06,340 - INFO - 20472 - Retrying request to /chat/completions in 0.050000 seconds
+2025-10-20 17:36:06,494 - ERROR - 17404 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 265. Please try again in 35ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:06,501 - INFO - 20472 - Retrying request to /chat/completions in 0.050000 seconds
+2025-10-20 17:36:06,661 - ERROR - 20472 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 382. Please try again in 50ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:06,680 - INFO - 17404 - Retrying request to /chat/completions in 6.546000 seconds
+2025-10-20 17:36:06,832 - INFO - 2580 - Retrying request to /chat/completions in 6.546000 seconds
+2025-10-20 17:36:07,001 - INFO - 10960 - Retrying request to /chat/completions in 6.548000 seconds
+2025-10-20 17:36:07,162 - ERROR - 20472 - Error extracting explicit API calls: Error code: 400 - {'error': {'message': "This model's maximum context length is 128000 tokens. However, your messages resulted in 132448 tokens. Please reduce the length of the messages.", 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+2025-10-20 17:36:07,350 - INFO - 20472 - Retrying request to /chat/completions in 6.546000 seconds
+2025-10-20 17:36:08,478 - INFO - 27152 - Retrying request to /chat/completions in 6.544000 seconds
+2025-10-20 17:36:08,570 - INFO - 4192 - Retrying request to /chat/completions in 6.547000 seconds
+2025-10-20 17:36:10,141 - INFO - 22476 - Retrying request to /chat/completions in 6.602000 seconds
+2025-10-20 17:36:10,633 - INFO - 23440 - Retrying request to /chat/completions in 6.548000 seconds
+2025-10-20 17:36:11,156 - INFO - 18080 - Retrying request to /chat/completions in 6.604000 seconds
+2025-10-20 17:36:11,520 - INFO - 19100 - Retrying request to /chat/completions in 6.600000 seconds
+2025-10-20 17:36:12,186 - INFO - 5264 - Retrying request to /chat/completions in 6.546000 seconds
+2025-10-20 17:36:12,324 - ERROR - 27112 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 49098. Please try again in 6.546s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:12,489 - INFO - 27112 - Retrying request to /chat/completions in 6.545000 seconds
+2025-10-20 17:36:12,563 - INFO - 5676 - Retrying request to /chat/completions in 6.546000 seconds
+2025-10-20 17:36:12,637 - ERROR - 436 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 49100. Please try again in 6.546s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:12,747 - INFO - 25184 - Retrying request to /chat/completions in 6.546000 seconds
+2025-10-20 17:36:12,751 - INFO - 436 - Retrying request to /chat/completions in 0.037000 seconds
+2025-10-20 17:36:12,937 - INFO - 436 - Retrying request to /chat/completions in 0.037000 seconds
+2025-10-20 17:36:13,097 - ERROR - 436 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 278. Please try again in 37ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:13,314 - INFO - 436 - Retrying request to /chat/completions in 6.548000 seconds
+2025-10-20 17:36:13,434 - INFO - 17404 - Retrying request to /chat/completions in 6.546000 seconds
+2025-10-20 17:36:13,654 - INFO - 2580 - Retrying request to /chat/completions in 6.546000 seconds
+2025-10-20 17:36:13,749 - ERROR - 10960 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 49114. Please try again in 6.548s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:14,374 - ERROR - 20472 - Error extracting explicit API calls: Error code: 400 - {'error': {'message': "This model's maximum context length is 128000 tokens. However, your messages resulted in 132449 tokens. Please reduce the length of the messages.", 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+2025-10-20 17:36:15,328 - ERROR - 4192 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 49106. Please try again in 6.547s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:15,475 - ERROR - 27152 - Error extracting explicit API calls: Error code: 400 - {'error': {'message': "This model's maximum context length is 128000 tokens. However, your messages resulted in 132445 tokens. Please reduce the length of the messages.", 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+2025-10-20 17:36:17,160 - ERROR - 22476 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 49522. Please try again in 6.602s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:17,429 - ERROR - 23440 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 49114. Please try again in 6.548s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:17,973 - ERROR - 18080 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 49534. Please try again in 6.604s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:18,321 - ERROR - 19100 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 49501. Please try again in 6.6s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:18,707 - INFO - 21844 - Retrying request to /chat/completions in 13.090000 seconds
+2025-10-20 17:36:18,957 - ERROR - 5264 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 49096. Please try again in 6.546s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:19,300 - INFO - 27112 - Retrying request to /chat/completions in 6.545000 seconds
+2025-10-20 17:36:19,367 - ERROR - 5676 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 49100. Please try again in 6.546s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:19,873 - ERROR - 25184 - Error extracting explicit API calls: Error code: 400 - {'error': {'message': "This model's maximum context length is 128000 tokens. However, your messages resulted in 132447 tokens. Please reduce the length of the messages.", 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+2025-10-20 17:36:20,115 - INFO - 436 - Retrying request to /chat/completions in 6.548000 seconds
+2025-10-20 17:36:20,156 - ERROR - 17404 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 49096. Please try again in 6.546s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:20,443 - ERROR - 2580 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 49099. Please try again in 6.546s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:26,096 - ERROR - 27112 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 49090. Please try again in 6.545s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:27,186 - ERROR - 436 - Error extracting explicit API calls: Error code: 400 - {'error': {'message': "This model's maximum context length is 128000 tokens. However, your messages resulted in 132475 tokens. Please reduce the length of the messages.", 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+2025-10-20 17:36:32,755 - ERROR - 21844 - Error extracting explicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 450000, Used 450000, Requested 98176. Please try again in 13.09s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-20 17:36:32,759 - WARNING - 11964 - No rules generated from paragraphs

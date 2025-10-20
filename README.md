@@ -2,20 +2,65 @@
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
-## Running instructrions
+## Overview
 
-To run LLM-Cloud-Hunter, use the main.py file.
-Add url's of new OSCTI to the urls list
+LLM Cloud Hunter automatically extracts detection rules from Cloud-based Cyber Threat Intelligence (CTI) reports. It supports both web URLs and PDF files as input sources.
 
-### Example:
+## Running Instructions
+
+### Processing URLs
+To run LLM-Cloud-Hunter with web URLs, use the main.py file and add URLs to the sources list:
+
 ```python
 if __name__ == '__main__':
-    urls = []
-    urls.append('https://sysdig.com/blog/cloud-breach-terraform-data-theft/')
+    sources = []
+    sources.append('https://sysdig.com/blog/cloud-breach-terraform-data-theft/')
 ```
 
+### Processing PDF Files (New Feature)
+LLM Cloud Hunter now supports PDF files as input! You can process threat intelligence reports in PDF format:
+
+```python
+if __name__ == '__main__':
+    sources = []
+    # Add PDF files
+    sources.append('path/to/threat_report.pdf')
+    sources.append('C:/Users/user/Documents/incident_report.pdf')
+    
+    # You can also mix URLs and PDF files
+    sources.append('https://permiso.io/blog/s/anatomy-of-attack-exposed-keys-to-crypto-mining/')
+```
+
+### Using the PDF Processing Helper
+For easier PDF processing, use the provided helper script:
+
+```bash
+# Process specific PDF files
+python process_pdfs.py report1.pdf report2.pdf
+
+# Process all PDFs in current directory (if any)
+python process_pdfs.py
+```
+
+### Requirements for PDF Processing
+Make sure to install the additional PDF processing dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+The new requirements include:
+- PyPDF2
+- pdfplumber  
+- pillow
+- pymupdf
+
+### Supported Input Types
+- **Web URLs**: Cybersecurity blog posts, incident reports, threat analysis articles
+- **PDF Files**: Threat intelligence reports, incident response documents, security research papers
+
 ### Output:
-In the folder output, using the name of the OSCTI,
+Detection rules are saved in the `output` folder using the source name (URL domain or PDF filename)
 
 
 ## 📄 Citation and DOI

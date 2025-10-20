@@ -1,0 +1,39 @@
+2025-10-08 14:43:08,313 - INFO - 18872 - Processing https://permiso.io/blog/s/anatomy-of-attack-exposed-keys-to-crypto-mining/
+2025-10-08 14:43:08,314 - INFO - 18872 - 	Preprocessing OSCTI
+2025-10-08 14:43:08,314 - INFO - 18872 - 		Downloading HTML
+2025-10-08 14:43:08,314 - INFO - 18872 - 			Initializing Chrome web driver
+2025-10-08 14:43:12,208 - INFO - 18872 - 			Fetching website
+2025-10-08 14:43:13,889 - INFO - 18872 - 			Scrolling down to the bottom of the page
+2025-10-08 14:43:14,935 - INFO - 18872 - 			Waiting for page to fully load
+2025-10-08 14:43:19,244 - INFO - 18872 - 			Extracting relevant element
+2025-10-08 14:43:21,520 - INFO - 18872 - 		Parsing HTML
+2025-10-08 14:43:21,551 - INFO - 18872 - 			Cleaning HTML
+2025-10-08 14:43:21,556 - INFO - 18872 - 			Fixing HTML structure
+2025-10-08 14:43:21,568 - INFO - 18872 - 			Filtering HTML elements
+2025-10-08 14:43:21,576 - INFO - 18872 - 			Parsing HTML
+2025-10-08 14:43:21,583 - INFO - 18872 - 			Refining Markdown
+2025-10-08 14:43:21,584 - INFO - 18872 - 		Splitting Markdown to paragraphs
+2025-10-08 14:43:21,584 - INFO - 18872 - 		Splitting Markdown and paragraphs to attack cases
+2025-10-08 14:43:21,983 - INFO - 18872 - 		Enhancing paragraphs with parent headings
+2025-10-08 14:43:21,984 - INFO - 18872 - 		Analyzing images
+2025-10-08 14:43:33,662 - INFO - 18872 - 		Filtering paragraphs
+2025-10-08 14:43:33,671 - INFO - 3784 - 	Processing paragraphs
+2025-10-08 14:43:39,264 - INFO - 9516 - Retrying request to /chat/completions in 4.744000 seconds
+2025-10-08 14:43:39,303 - INFO - 15196 - Retrying request to /chat/completions in 1.668000 seconds
+2025-10-08 14:43:39,363 - INFO - 18288 - Retrying request to /chat/completions in 4.902000 seconds
+2025-10-08 14:43:39,968 - INFO - 23108 - Retrying request to /chat/completions in 4.536000 seconds
+2025-10-08 14:43:41,151 - INFO - 15196 - Retrying request to /chat/completions in 1.668000 seconds
+2025-10-08 14:43:42,926 - ERROR - 15196 - Error generating Sigma rules: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 30000, Used 30000, Requested 834. Please try again in 1.668s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-08 14:43:44,111 - INFO - 9516 - Retrying request to /chat/completions in 4.744000 seconds
+2025-10-08 14:43:44,333 - INFO - 18288 - Retrying request to /chat/completions in 4.902000 seconds
+2025-10-08 14:43:45,626 - INFO - 23108 - Retrying request to /chat/completions in 4.536000 seconds
+2025-10-08 14:43:48,976 - ERROR - 9516 - Error extracting implicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 30000, Used 30000, Requested 2372. Please try again in 4.744s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-08 14:43:50,299 - INFO - 18288 - Retrying request to /chat/completions in 4.902000 seconds
+2025-10-08 14:43:50,343 - INFO - 23108 - Retrying request to /chat/completions in 4.536000 seconds
+2025-10-08 14:43:56,117 - INFO - 23108 - Retrying request to /chat/completions in 4.536000 seconds
+2025-10-08 14:43:56,757 - INFO - 18288 - Retrying request to /chat/completions in 4.902000 seconds
+2025-10-08 14:44:01,746 - INFO - 18288 - Retrying request to /chat/completions in 4.902000 seconds
+2025-10-08 14:44:01,754 - INFO - 23108 - Retrying request to /chat/completions in 8.032000 seconds
+2025-10-08 14:44:06,766 - ERROR - 18288 - Error extracting implicit API calls: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 30000, Used 30000, Requested 2451. Please try again in 4.902s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-08 14:44:09,919 - INFO - 23108 - Retrying request to /chat/completions in 8.032000 seconds
+2025-10-08 14:44:18,163 - ERROR - 23108 - Error extracting TTPs: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-e9JghXKsYWGHEUWhD0BW73aW on tokens per min (TPM): Limit 30000, Used 26702, Requested 4016. Please try again in 1.436s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}

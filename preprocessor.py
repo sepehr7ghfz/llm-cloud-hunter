@@ -134,10 +134,11 @@ class Preprocessor:
         num_tokens = len(encoding.encode(string))
         return num_tokens
 
-    def preprocess_oscti(self, url: str, include_images: bool = True) -> list[tuple[str, list[str]]] | None:
+    def preprocess_oscti(self, source: str, include_images: bool = True) -> list[tuple[str, list[str]]] | None:
         result = []
-        logging.info('\t\tDownloading HTML')
-        html = Downloader.fetch_website(url)
+        source_type = "PDF" if source.lower().endswith('.pdf') else "HTML"
+        logging.info(f'\t\tDownloading {source_type}')
+        html = Downloader.fetch_content(source)
         if html:
             logging.info(f'\t\tParsing HTML')
             markdown = Parser.parse_html(html, include_images)

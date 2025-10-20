@@ -1,0 +1,24 @@
+2025-10-20 18:09:39,268 - INFO - 27156 - Processing PDF file: C:\Users\umroot\Documents\llm-cloud-hunter\cloud-security-threat-report.pdf
+2025-10-20 18:09:39,269 - INFO - 27156 - 	Preprocessing OSCTI
+2025-10-20 18:09:39,269 - INFO - 27156 - 		Downloading PDF
+2025-10-20 18:09:39,270 - INFO - 27156 - 			Processing PDF file: cloud-security-threat-report.pdf
+2025-10-20 18:09:39,270 - INFO - 27156 - 			Opening PDF file: cloud-security-threat-report.pdf
+2025-10-20 18:09:39,274 - INFO - 27156 - 			Processing page 1/12
+2025-10-20 18:09:39,561 - INFO - 27156 - 			Processing page 2/12
+2025-10-20 18:09:39,588 - INFO - 27156 - 			Processing page 3/12
+2025-10-20 18:09:39,623 - INFO - 27156 - 			Processing page 4/12
+2025-10-20 18:09:39,647 - INFO - 27156 - 			Processing page 5/12
+2025-10-20 18:09:39,666 - INFO - 27156 - 			Processing page 6/12
+2025-10-20 18:09:39,700 - INFO - 27156 - 			Processing page 7/12
+2025-10-20 18:09:39,734 - INFO - 27156 - 			Processing page 8/12
+2025-10-20 18:09:39,761 - INFO - 27156 - 			Processing page 9/12
+2025-10-20 18:09:39,795 - INFO - 27156 - 			Processing page 10/12
+2025-10-20 18:09:39,814 - INFO - 27156 - 			Processing page 11/12
+2025-10-20 18:09:39,838 - INFO - 27156 - 			Processing page 12/12
+2025-10-20 18:09:39,862 - INFO - 27156 - 			Successfully processed PDF with 12 pages
+2025-10-20 18:09:39,864 - INFO - 27156 - 		Parsing HTML
+2025-10-20 18:09:39,879 - INFO - 27156 - 			Cleaning HTML
+2025-10-20 18:09:39,880 - INFO - 27156 - 			Fixing HTML structure
+2025-10-20 18:09:39,880 - INFO - 27156 - 			Filtering HTML elements
+2025-10-20 18:09:39,892 - INFO - 27156 - 			Parsing HTML
+2025-10-20 18:09:39,926 - INFO - 27156 - 			Refining Markdown
